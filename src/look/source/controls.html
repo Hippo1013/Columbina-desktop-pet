@@ -1,0 +1,48 @@
+<div id="lookPane">
+<div class="layout">
+<section class="panel lookStage" aria-label="鼠标跟随">
+<div id="meadow" data-bg="day">
+<!--ORBIT-->
+<div class="tools">
+ <div class="seg" id="displayChoices"><button id="discrete" aria-pressed="true" title="逐格查看安装用图集">图集 16 向</button><button id="fluid" aria-pressed="false" title="沿较短方向逐格转头，抑制临界角附近的来回跳动">平滑跟随</button></div>
+ <div class="switches">
+ <button class="swatch" data-tone="day" aria-label="月白背景" title="月白背景" aria-pressed="true"></button>
+ <button class="swatch" data-tone="night" aria-label="夜色背景" title="夜色背景" aria-pressed="false"></button>
+ <button class="swatch" data-tone="grid" aria-label="透明网格" title="透明网格" aria-pressed="false"></button>
+ <button id="lookNative" aria-pressed="false" title="切换 192 × 208 原尺寸"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><path d="M9 9h6v6H9z"/></svg><span>原尺寸</span></button>
+ </div>
+</div>
+<canvas id="lookSprite" width="192" height="208" aria-label="移动鼠标或触摸拖动可转头，点一下锁定方向"></canvas>
+<div id="pointerLight" hidden><svg viewBox="0 0 26 26"><path d="M13 0Q13 13 26 13Q13 13 13 26Q13 13 0 13Q13 13 13 0Z" stroke="none" fill="currentColor"/></svg></div>
+<div class="below"><span id="guide"><svg viewBox="0 0 24 24"><path d="m5 4 5 17 3-8 7-2Z"/><path d="m13 14 6 6"/></svg><span id="touchGuide">移动鼠标转头，轻点锁定</span></span><span id="directionTag" class="num">待机 A</span></div>
+</div>
+<div class="bar followBar">
+<div class="trackBtns">
+ <button id="following" aria-pressed="true" title="鼠标或触控拖动"><svg viewBox="0 0 24 24"><path d="m5 3 6 18 3-8 7-3Z"/><path d="m14 13 6 7"/></svg>跟随</button>
+ <button id="watch" aria-pressed="false" title="按顺时针循环播放（空格）"><svg viewBox="0 0 24 24"><path d="M19 11a7.5 7.5 0 1 0-2 7M20 4l-.5 7-6-2"/></svg><span>绕一圈</span></button>
+ <button id="pinView" aria-pressed="false" title="保持当前方向"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>锁定</button>
+</div>
+<button id="homeLook" title="回到原版待机（Home）">待机 A</button>
+</div>
+</section>
+<aside class="panel lookControls">
+ <div class="cap"><h2>朝向</h2><span class="subtle">正上方为 0° · 顺时针</span></div>
+ <div id="compass">
+   <div class="compassTrack"></div>
+   <div id="needle" hidden></div>
+   <button id="readAngle" aria-label="回到待机 A"><strong id="degree">A</strong><span id="bearing">待机</span></button>
+ </div>
+ <div class="sensitivity">
+  <div class="cap"><h2>方向权重</h2><button id="resetGain">恢复默认</button></div>
+  <label>水平分量<input type="range" id="sensX" min="0" max="100" step="1" value="100"><output for="sensX" id="outX">100%</output></label>
+  <label>垂直分量<input type="range" id="sensY" min="0" max="100" step="1" value="100"><output for="sensY" id="outY">100%</output></label>
+ </div>
+ <p class="lookHint" id="lookHint">调节滑块会启用平滑跟随，改变鼠标在斜向时的水平与垂直权重。</p>
+</aside>
+</div>
+<section class="panel timeline lookLine">
+<div class="top"><div class="title"><h2>方向 · 16</h2><span class="subtle" id="stepHelp">点选单格锁定方向</span></div><div class="tools2"><a class="pin" download id="downloadLook">保存方向帧</a><a class="pin" download="Columbina-look.png" id="downloadSpin">透明动图</a></div></div>
+<div id="lookFrames"></div>
+</section>
+<footer><span id="lookFoot">每格 192 × 208 像素 · 默认展示最终图集</span><span><kbd>空格</kbd> 绕行 / 暂停　<kbd>←</kbd><kbd>→</kbd> 切换方向　<kbd>Esc</kbd> 恢复跟随</span></footer>
+</div>

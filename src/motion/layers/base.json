@@ -1,0 +1,454 @@
+{
+  "width": 1285,
+  "height": 1224,
+  "layers": [
+    {
+      "id": "wingLU",
+      "group": "01 羽翼",
+      "name": "左翼 · 上翎",
+      "file": "01-wingLU.png",
+      "x": 283,
+      "y": 92,
+      "width": 352,
+      "height": 268,
+      "pivot": [
+        520,
+        295
+      ]
+    },
+    {
+      "id": "wingLD",
+      "group": "01 羽翼",
+      "name": "左翼 · 垂羽",
+      "file": "02-wingLD.png",
+      "x": 287,
+      "y": 469,
+      "width": 230,
+      "height": 232,
+      "pivot": [
+        488,
+        474
+      ]
+    },
+    {
+      "id": "wingLM",
+      "group": "01 羽翼",
+      "name": "左翼 · 中翎",
+      "file": "03-wingLM.png",
+      "x": 231,
+      "y": 325,
+      "width": 301,
+      "height": 189,
+      "pivot": [
+        503,
+        387
+      ]
+    },
+    {
+      "id": "wingRU",
+      "group": "01 羽翼",
+      "name": "右翼 · 上翎",
+      "file": "04-wingRU.png",
+      "x": 920,
+      "y": 19,
+      "width": 141,
+      "height": 196,
+      "pivot": [
+        955,
+        162
+      ]
+    },
+    {
+      "id": "wingRM",
+      "group": "01 羽翼",
+      "name": "右翼 · 侧羽",
+      "file": "05-wingRM.png",
+      "x": 1068,
+      "y": 262,
+      "width": 106,
+      "height": 128,
+      "pivot": [
+        1093,
+        352
+      ]
+    },
+    {
+      "id": "rear",
+      "group": "02 长发",
+      "name": "后发 · 内层",
+      "file": "06-rear.png",
+      "x": 574,
+      "y": 532,
+      "width": 485,
+      "height": 421,
+      "pivot": [
+        838,
+        472
+      ]
+    },
+    {
+      "id": "tail",
+      "group": "02 长发",
+      "name": "左后发 · 曳地长发",
+      "file": "07-tail.png",
+      "x": 17,
+      "y": 502,
+      "width": 693,
+      "height": 563,
+      "pivot": [
+        484,
+        513
+      ]
+    },
+    {
+      "id": "tailR",
+      "group": "02 长发",
+      "name": "右后发 · 垂发",
+      "file": "08-tailR.png",
+      "x": 987,
+      "y": 498,
+      "width": 190,
+      "height": 298,
+      "pivot": [
+        1030,
+        506
+      ]
+    },
+    {
+      "id": "underskirt",
+      "group": "03 裙摆与双腿",
+      "name": "内裙 · 蓝色衬里",
+      "file": "09-underskirt.png",
+      "x": 446,
+      "y": 934,
+      "width": 672,
+      "height": 271,
+      "pivot": [
+        887,
+        963
+      ]
+    },
+    {
+      "id": "skirtL",
+      "group": "03 裙摆与双腿",
+      "name": "外裙 · 左侧拖尾",
+      "file": "10-skirtL.png",
+      "x": 222,
+      "y": 855,
+      "width": 637,
+      "height": 350,
+      "pivot": [
+        806,
+        896
+      ]
+    },
+    {
+      "id": "skirtR",
+      "group": "03 裙摆与双腿",
+      "name": "外裙 · 右侧拖尾",
+      "file": "11-skirtR.png",
+      "x": 900,
+      "y": 860,
+      "width": 359,
+      "height": 306,
+      "pivot": [
+        965,
+        916
+      ]
+    },
+    {
+      "id": "legL",
+      "group": "03 裙摆与双腿",
+      "name": "左腿 · 交叉绑带",
+      "file": "12-legL.png",
+      "x": 789,
+      "y": 947,
+      "width": 170,
+      "height": 246,
+      "pivot": [
+        846,
+        987
+      ]
+    },
+    {
+      "id": "legR",
+      "group": "03 裙摆与双腿",
+      "name": "右腿 · 交叉绑带",
+      "file": "13-legR.png",
+      "x": 867,
+      "y": 952,
+      "width": 151,
+      "height": 232,
+      "pivot": [
+        934,
+        981
+      ]
+    },
+    {
+      "id": "body",
+      "group": "04 肩颈与手臂",
+      "name": "上身 · 交领",
+      "file": "14-body.png",
+      "x": 763,
+      "y": 627,
+      "width": 225,
+      "height": 305,
+      "pivot": [
+        889,
+        931
+      ]
+    },
+    {
+      "id": "collar",
+      "group": "04 肩颈与手臂",
+      "name": "领结 · 飘带",
+      "file": "15-collar.png",
+      "x": 840,
+      "y": 638,
+      "width": 138,
+      "height": 115,
+      "pivot": [
+        910,
+        679
+      ]
+    },
+    {
+      "id": "sleeveL",
+      "group": "04 肩颈与手臂",
+      "name": "左肩 · 羽袖",
+      "file": "16-sleeveL.png",
+      "x": 559,
+      "y": 732,
+      "width": 293,
+      "height": 308,
+      "pivot": [
+        801,
+        760
+      ]
+    },
+    {
+      "id": "sleeveR",
+      "group": "04 肩颈与手臂",
+      "name": "右肩 · 羽袖",
+      "file": "17-sleeveR.png",
+      "x": 929,
+      "y": 730,
+      "width": 183,
+      "height": 300,
+      "pivot": [
+        956,
+        758
+      ]
+    },
+    {
+      "id": "handL",
+      "group": "04 肩颈与手臂",
+      "name": "左手 · 腕带",
+      "file": "18-handL.png",
+      "x": 801,
+      "y": 903,
+      "width": 88,
+      "height": 87,
+      "pivot": [
+        818,
+        915
+      ]
+    },
+    {
+      "id": "handR",
+      "group": "04 肩颈与手臂",
+      "name": "右手 · 腕带",
+      "file": "19-handR.png",
+      "x": 888,
+      "y": 904,
+      "width": 82,
+      "height": 86,
+      "pivot": [
+        957,
+        920
+      ]
+    },
+    {
+      "id": "jewel",
+      "group": "04 肩颈与手臂",
+      "name": "胸饰 · 蓝宝石与弯月",
+      "file": "20-jewel.png",
+      "x": 817,
+      "y": 757,
+      "width": 150,
+      "height": 204,
+      "pivot": [
+        891,
+        817
+      ]
+    },
+    {
+      "id": "face",
+      "group": "05 面部",
+      "name": "脸 · 腮红",
+      "file": "21-face.png",
+      "x": 706,
+      "y": 378,
+      "width": 363,
+      "height": 291,
+      "pivot": [
+        887,
+        549
+      ]
+    },
+    {
+      "id": "eyeL",
+      "group": "05 面部",
+      "name": "左眼 · 闭目",
+      "file": "23-eyeL.png",
+      "x": 759,
+      "y": 494,
+      "width": 141,
+      "height": 51,
+      "pivot": [
+        830,
+        520
+      ]
+    },
+    {
+      "id": "eyeR",
+      "group": "05 面部",
+      "name": "右眼 · 闭目",
+      "file": "24-eyeR.png",
+      "x": 983,
+      "y": 495,
+      "width": 82,
+      "height": 36,
+      "pivot": [
+        1017,
+        514
+      ]
+    },
+    {
+      "id": "veil",
+      "group": "05 面部",
+      "name": "眼罩 · 菱格蕾丝",
+      "file": "22-veil.png",
+      "x": 722,
+      "y": 392,
+      "width": 332,
+      "height": 189,
+      "pivot": [
+        890,
+        490
+      ]
+    },
+    {
+      "id": "smile",
+      "group": "05 面部",
+      "name": "嘴 · 浅笑",
+      "file": "25-smile.png",
+      "x": 891,
+      "y": 596,
+      "width": 72,
+      "height": 18,
+      "pivot": [
+        926,
+        604
+      ]
+    },
+    {
+      "id": "crown",
+      "group": "06 发型与头饰",
+      "name": "发顶 · 外轮廓",
+      "file": "26-crown.png",
+      "x": 421,
+      "y": 88,
+      "width": 789,
+      "height": 471,
+      "pivot": [
+        848,
+        484
+      ]
+    },
+    {
+      "id": "side",
+      "group": "06 发型与头饰",
+      "name": "左发束 · 交叉缎带",
+      "file": "27-side.png",
+      "x": 515,
+      "y": 160,
+      "width": 309,
+      "height": 628,
+      "pivot": [
+        654,
+        414
+      ]
+    },
+    {
+      "id": "tassel",
+      "group": "06 发型与头饰",
+      "name": "左发绳 · 玫红穗子",
+      "file": "28-tassel.png",
+      "x": 549,
+      "y": 785,
+      "width": 132,
+      "height": 132,
+      "pivot": [
+        647,
+        789
+      ]
+    },
+    {
+      "id": "clasp",
+      "group": "06 发型与头饰",
+      "name": "发饰 · 金色菱扣",
+      "file": "29-clasp.png",
+      "x": 617,
+      "y": 730,
+      "width": 64,
+      "height": 99,
+      "pivot": [
+        650,
+        779
+      ]
+    },
+    {
+      "id": "fringeL",
+      "group": "06 发型与头饰",
+      "name": "左鬓 · 脸侧卷发",
+      "file": "30-fringeL.png",
+      "x": 691,
+      "y": 159,
+      "width": 152,
+      "height": 450,
+      "pivot": [
+        747,
+        351
+      ]
+    },
+    {
+      "id": "fringeR",
+      "group": "06 发型与头饰",
+      "name": "右鬓 · 脸侧卷发",
+      "file": "31-fringeR.png",
+      "x": 1015,
+      "y": 293,
+      "width": 94,
+      "height": 289,
+      "pivot": [
+        1048,
+        334
+      ]
+    },
+    {
+      "id": "bangs",
+      "group": "06 发型与头饰",
+      "name": "齐刘海 · 眉梢",
+      "file": "32-bangs.png",
+      "x": 746,
+      "y": 159,
+      "width": 329,
+      "height": 282,
+      "pivot": [
+        877,
+        234
+      ]
+    }
+  ]
+}

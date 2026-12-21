@@ -1,0 +1,1182 @@
+{
+  "motion/frames/failed/00.png": "2494c10c9f7708bcb8c1ab8d477c8892031696d760404f5d3018dfa5b9b543b2",
+  "motion/frames/failed/01.png": "aa87259a9ff4af2dbaee05716e791847d2acaf8cd699d06a4744a4b49ead4aee",
+  "motion/frames/failed/02.png": "3f65b2e57e0fd410b8b615b3be0d232504876f713837b6d48ec0f933683b7072",
+  "motion/frames/failed/03.png": "4470e98db68727c41d4207f347d34d205c11cb1f21dd32693cc60626226956ec",
+  "motion/frames/failed/04.png": "abfdf39440b9c8a7844cfe363f50841462d25e76f2a9580cfde84ab678c9ad58",
+  "motion/frames/failed/05.png": "a2ad3c6cac5fedb2f6fe75d6f4e20fda6a571695b3c2ed8e67e47d48ed0b5334",
+  "motion/frames/failed/06.png": "2a0a99a09676578e93bc4363d8a1f1a50d63126fd21a7e15360db18558b20ec2",
+  "motion/frames/failed/07.png": "53f6a0bc58cec792b6bbece40729bc004f67746070a757f69f4ba7f5252c1608",
+  "motion/frames/idle/00.png": "ea5e6e2da7d8bd489ef6624eee049af4e3c443f86f2fe73c29f7bfced20c95eb",
+  "motion/frames/idle/01.png": "da176a8eb640dd2954928d85c7fb89157eef68038e42a3e162db497b1cbb6bff",
+  "motion/frames/idle/02.png": "8cfdf53668cba3543590a8721948e71a5a250952417eb0df0cc48d8c58973cb9",
+  "motion/frames/idle/03.png": "d594ad038db0948f15eda667c6586102d1f6b3ee87dbd3e01334d049e78c17c5",
+  "motion/frames/idle/04.png": "184abf77dcb980f549f99fa5c05c289d5bc563aeb3817829829fbc98fb2b3cd8",
+  "motion/frames/idle/05.png": "443d7a26c9285916a1bec8ac18f3a967b79585ee7e43fe909ca80ae7bd551936",
+  "motion/frames/jumping/00.png": "9c4a0b753b1bd4011240e2eceb6f334c3268e3a449ea116a5e8f68c925e7b605",
+  "motion/frames/jumping/01.png": "be15ba312b2abc8c01aaa3b6e79f0a872330e94034966fe27e638cdb36d6fb95",
+  "motion/frames/jumping/02.png": "b0c14f817ad7f076f1f4a6344ac951c0fb6123b563c71ca8fe78651f5fb36e6b",
+  "motion/frames/jumping/03.png": "0d3a38173db44e0416146fa82f399f84dab1c250d26ec2cdcdf5416e47b59309",
+  "motion/frames/jumping/04.png": "ea5e6e2da7d8bd489ef6624eee049af4e3c443f86f2fe73c29f7bfced20c95eb",
+  "motion/frames/review/00.png": "5820d56ad15032b732eb9a152c85a9677475bd7179bc38bd03b8855465f4eb62",
+  "motion/frames/review/01.png": "dc2c9a7441eeb7fa251474ae0622fb0d2db6e79c26cf14b80d4af7ed5f28c687",
+  "motion/frames/review/02.png": "1fc862744801b39b405b8a2543867031d061404829d5f97d04e2a37f33187448",
+  "motion/frames/review/03.png": "e946a96e9212043874fd63693ff96da19591d053b9ec3e98bf466b64ce08d67c",
+  "motion/frames/review/04.png": "f76003773deafc991f41ab717a50b696f66a18d121805a505d395b9d21ec3f9d",
+  "motion/frames/review/05.png": "74ceabfa7679c2fb69e9ea923360287a5dc4c3976298f5361f2bacae8c85036e",
+  "motion/frames/running/00.png": "90987e18b2798d66670a6ce11144b7423a38df62a0569c1f759c7ff8624ee88e",
+  "motion/frames/running/01.png": "8e3ab4c69ec64f8733991578a882f76f7ecd8d734d6b3f196017c46d5ac365fa",
+  "motion/frames/running/02.png": "14383863ba4b76b5cc35bdc42f02faa347d2f1ee0a07fbce64a6a352095eab30",
+  "motion/frames/running/03.png": "6c8df86c1cdcf4cee394a2b0e3c2d8256285653bcf2d6b4b207f704bdb4d76a8",
+  "motion/frames/running/04.png": "c6ceb2f3167c9ad43faf2058b774a50efbb5b8de42836cada79de8cb91922544",
+  "motion/frames/running/05.png": "5c49991d6cdf6083d7a6b6f760e4cb6d3e5739ce13cbf9d3e636cd3f83c68f1e",
+  "motion/frames/running-left/00.png": "45973745317678aae068daa1cb3b3dd27d512527396606bc06bb8972b204bf2a",
+  "motion/frames/running-left/01.png": "0d03e415802e42f1d0c265456a9f6255b25af05942227fa803059049c3b9d8a8",
+  "motion/frames/running-left/02.png": "e5b9d823be87f586594cc046ef4119f9868dd722622c692e10e13342bb52f935",
+  "motion/frames/running-left/03.png": "092e49d70a545d59a37a782c24f6983e13c3c93fa6e247018a51597fb780a608",
+  "motion/frames/running-left/04.png": "5bd571e888bdcad0727db0e280c91ac7debbc5fc9494ce6b1643a69b3bcee66e",
+  "motion/frames/running-left/05.png": "628385d92e7a470d754c71808adde77be8e4a5cb12e46b1a4fb4f26b9640a7a8",
+  "motion/frames/running-left/06.png": "a879694dba05372a545644c5f451ba858d2cde69414ad9f8dc3a02fe2d347c5a",
+  "motion/frames/running-left/07.png": "308e70eec4a0b02b9df10482303d53b3262e24b0802261bd3b5e681793a0543f",
+  "motion/frames/running-right/00.png": "c4dc5f6800328a223a739631f84813fd45423cd7522d61476631fe86c8f55393",
+  "motion/frames/running-right/01.png": "939067aefce6ccb8d28da20e8d87ae7b5918843b8bae07076f109cbec47aecce",
+  "motion/frames/running-right/02.png": "ac718d58ac3051a6c7f0f89d191d372271b4de516514b8ac52a41ebb6f195939",
+  "motion/frames/running-right/03.png": "294927550d8887e8a29b47744cf5ce95f1e54fddf5bdfa37c5e05e06cc2e5cc3",
+  "motion/frames/running-right/04.png": "ce233e0437a4c70c08ded713026d09085b8029b145eb68b13004e311ffc941b9",
+  "motion/frames/running-right/05.png": "02a176481e9a3d1218518deddbf2063d9d539e742093cfe4fa518a571c0a7b47",
+  "motion/frames/running-right/06.png": "0ae1e64e26512bac55d201a0601e6117c7b75682b425b6b1b4b2b67aa8d7922b",
+  "motion/frames/running-right/07.png": "96b62dab1405bca49076834080bdba07b015519d1e6cb09da3add3b19a68ad0c",
+  "motion/frames/waiting/00.png": "6cd15700d563ddf270241f2df2a659b6646cb9ce10d2a2267785b7e4a70bb701",
+  "motion/frames/waiting/01.png": "77fca17e51972b032fc053b591873b712d4dfff80063e178b7f0ad2155702f3b",
+  "motion/frames/waiting/02.png": "7d587664e11d489d8db848f402bdb8d50dbd4b8191b5d099e8d40a4594b7db04",
+  "motion/frames/waiting/03.png": "52965c6b69101f6c3365069bf1481b9daa82a248a3fdb06927163f15e1ad87ff",
+  "motion/frames/waiting/04.png": "29ed310e54c093b38b3b73865c14291c0ea3035caad193f04fae5ee8f997ad39",
+  "motion/frames/waiting/05.png": "fa605cb84378f568f11d0224f6b92ec1f4681ae905365fec76ac6ee49b375f7c",
+  "motion/frames/waving/00.png": "eb82f87f4658d679b798355b4978c1abc728956075e2b80a8a7443017cd2b287",
+  "motion/frames/waving/01.png": "f71cb543d728a6ca19111fc3feb41b87fe2246fff872148a7d6a4530ae1609cf",
+  "motion/frames/waving/02.png": "ce82f754b60e7579f70f7f03822481d53db1fc86bd94a29135a83527749d14b8",
+  "motion/frames/waving/03.png": "19e74c3ee0653361e0c4d50155365ae94f744cecd00c19e42fd72ae50c92a0ab",
+  "motion/keyframes/failed.png": "6fdbc84d96a1aaf902a705506ec514261901c73f7063e2d6904062f08ab56f63",
+  "motion/keyframes/neutral.png": "6e7755b149eb1f0238e254494e4b50eea0d14ca27053c151ecfb2d2c7b4c11ee",
+  "motion/keyframes/review.png": "d40ffc8f7cba64ed4222c736fa9fd726adeed2bd3d01644b83ca671ef41eeb19",
+  "motion/keyframes/running.png": "fa8f7d3a497095dd6aea46fc2fe1f3f9ed95f42031a2c79d67de21b6fb1b7dec",
+  "motion/keyframes/waving.png": "3fd7ad447e9f3f041f0bef0257f2698e28c96f9dbff35f75cf5c4588e4f66571",
+  "look/export/000.png": "d2db0dd2ad48ddef88cae1b0ca84476c40af5a308c05ff12612e3d00d78b944d",
+  "look/export/022.5.png": "db69f0880619100894b35a302d6f9890cbffae45e6ddfa8dec45f20f6b17964f",
+  "look/export/045.png": "18c0c34c36df3733811aae815cb7922121799742ef3fd968125249336fef90e5",
+  "look/export/067.5.png": "976f4f05ecd18011b913b52f5ddb4cea43379b439fc8c748ba23bb2bb1d27385",
+  "look/export/090.png": "fc0620b0a2325074c5193a0ebe2c8f116badff7ab2c377eb10c12ed20cd354d1",
+  "look/export/112.5.png": "cc4af9945b76cf9eb1b10cbc3954499e85f7985ac182d6833cf8759d0e648d96",
+  "look/export/135.png": "8fc7a705590fb5a87969519adb63cc7b1272f0db7d5cbdbb392689ca2eea2c0e",
+  "look/export/157.5.png": "b7c766d431ff0d78d2e658652ed0f62effe6130fd32316a7f16b45b87553b95a",
+  "look/export/180.png": "a0167ebd9099d43702114eefd5dfba6a3a960b6d3b69daa82870b234becf047f",
+  "look/export/202.5.png": "586219ec11fc0bdf7f6b7c2fc34560b57b3091a3c437936248cb8c275b08ba0d",
+  "look/export/225.png": "50e1e25f9c82fb42d9cb7b72d1108e6111beec9793f59abc013d8d1b9853bc5f",
+  "look/export/247.5.png": "947bbd62cfd619ffc44264f55b983ef8c63e701b8e67aa2997b72483503136d7",
+  "look/export/270.png": "149474ef4556cb54b5bc39a85ae0cf341963ba1796d7c7def842987d42481b43",
+  "look/export/292.5.png": "b429f6b3160ef3c2e1ed442b5cf81b100c5c956e149a699b81335e65c33b43fa",
+  "look/export/315.png": "269978b29d3bfba1e6c8e5180f2b155fc259c4278d065e309960cb8167d8fd99",
+  "look/export/337.5.png": "3fe0638a92cd888597117d8640e5e345f3449edb50fa07e65382a9e96808bf6d",
+  "look/master/000.png": "38afacfe6e8c8c4962d368a5473a7f1c1a3e0256b1bec779b1dcac8028eb8f89",
+  "look/master/022.5.png": "386ed870748f181418b2354e64121d198ab8847bd842df99fa887c2a0a2b99bb",
+  "look/master/045.png": "d46fcbc86b2f5c5c40d6b03b4a515000c06d10bf93d5291a7a4bbaa3f4bb93b7",
+  "look/master/067.5.png": "c7f84fdb8efe1ee1589a5f85c681f6b03102b629c1a15a68c7a0d92d0e8116a4",
+  "look/master/090.png": "77b8d9dc3945525ba10780ee1a25c2ee535ec30edaa1784a941a90f5b5c32916",
+  "look/master/112.5.png": "7fb24d8de443d725d3aa6aac946ecb4bde02639b6053d2d2ebaeb3fc02bf54d9",
+  "look/master/135.png": "c61ab2b30828c2ad28c78a6f0a5e15965e3b8a4aa7f1ba141e838e6ae3746017",
+  "look/master/157.5.png": "ad52cd15921a55caa9b06f1dd3784092b11ecceb758238b3406ee25ea20dcad4",
+  "look/master/180.png": "561134d1017bf4c7f3de0edef13cf9306d6a7dbf82261ffc6679c760e756f5ce",
+  "look/master/202.5.png": "81845b89008a78302697dc87588a0ab6d5315cbb9faef00d830daa0926d07c55",
+  "look/master/225.png": "194433b5c48385ed9cd597412ee3f79ead592e824bd6dd2393b25eb791702b16",
+  "look/master/247.5.png": "3463caf4a398531cbee90b61451c2ad12d7e05da4d0bbcc6827b6a74e6408bc7",
+  "look/master/270.png": "0044d0f9512d07a02dc0478e12904789cd609f8ba5930b5b26d28c817e32aac7",
+  "look/master/292.5.png": "ecd628b210199262fe12cc2e55855eb86961d55077675fde5361aab83e2c07eb",
+  "look/master/315.png": "3a3730d7c5483666129453d76428c83c85990b65177c99e562d0ef61a97f5527",
+  "look/master/337.5.png": "c520b5d3e579d9d2a5167396d89e02b3078f977d0248789364161ecfbfef7c28",
+  "look/adjusted/000.png": "7f08a655cb00a36f6c369068ed364107ad86b8cecc6285eef46201ea888216cf",
+  "body": {
+    "method": "Mean absolute RGB difference on grey 128 (0-255), estimated at fixed positions, equally weighted pairs. Includes 337.5 to 0. Native alpha <=16 cleared. HD uses full alpha.",
+    "control": "First-pass fitting of the same 16 source PNGs, including the approved 000 neck.",
+    "regionConvention": "[left,top,right,bottom) in 192x208. Body uses its own window, not a sum of overlapping detail boxes. Some hair or shadows may overlap the edges.",
+    "regions": {
+      "body": [
+        [
+          107,
+          133,
+          144,
+          138
+        ],
+        [
+          104,
+          138,
+          148,
+          153
+        ],
+        [
+          100,
+          153,
+          151,
+          157
+        ],
+        [
+          96,
+          157,
+          155,
+          161
+        ],
+        [
+          95,
+          161,
+          158,
+          165
+        ],
+        [
+          92,
+          165,
+          161,
+          169
+        ],
+        [
+          88,
+          169,
+          165,
+          173
+        ],
+        [
+          79,
+          173,
+          171,
+          177
+        ],
+        [
+          69,
+          177,
+          177,
+          181
+        ],
+        [
+          46,
+          181,
+          187,
+          195
+        ]
+      ],
+      "brooch": [
+        [
+          120,
+          137,
+          132,
+          147
+        ]
+      ],
+      "pendant": [
+        [
+          122,
+          147,
+          130,
+          156
+        ]
+      ],
+      "cuffLeft": [
+        [
+          107,
+          133,
+          118,
+          147
+        ]
+      ],
+      "cuffRight": [
+        [
+          134,
+          133,
+          144,
+          147
+        ]
+      ],
+      "goldLeft": [
+        [
+          104,
+          138,
+          109,
+          144
+        ]
+      ],
+      "goldRight": [
+        [
+          143,
+          138,
+          148,
+          144
+        ]
+      ],
+      "hands": [
+        [
+          114,
+          155,
+          138,
+          166
+        ]
+      ],
+      "knees": [
+        [
+          115,
+          166,
+          141,
+          177
+        ]
+      ],
+      "feet": [
+        [
+          121,
+          177,
+          147,
+          195
+        ]
+      ],
+      "tulleLeft": [
+        [
+          99,
+          155,
+          113,
+          168
+        ]
+      ],
+      "tulleRight": [
+        [
+          140,
+          155,
+          154,
+          168
+        ]
+      ],
+      "pleats": [
+        [
+          87,
+          171,
+          114,
+          191
+        ],
+        [
+          147,
+          171,
+          163,
+          191
+        ]
+      ],
+      "hemLeft": [
+        [
+          47,
+          181,
+          87,
+          194
+        ]
+      ],
+      "hemRight": [
+        [
+          163,
+          181,
+          187,
+          194
+        ]
+      ]
+    },
+    "native": {
+      "body": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 6.8685,
+          "after": 2.9254,
+          "reductionPercent": 57.4087,
+          "peakBefore": 10.65,
+          "peakAfter": 3.8053
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 8.2701,
+          "after": 3.4329,
+          "reductionPercent": 58.4905,
+          "peakBefore": 10.8751,
+          "peakAfter": 4.7711
+        },
+        "transitions": [
+          {
+            "from": "000",
+            "to": "022.5",
+            "before": 10.65,
+            "after": 3.6772
+          },
+          {
+            "from": "022.5",
+            "to": "045",
+            "before": 7.7693,
+            "after": 2.3603
+          },
+          {
+            "from": "045",
+            "to": "067.5",
+            "before": 5.2468,
+            "after": 2.4211
+          },
+          {
+            "from": "067.5",
+            "to": "090",
+            "before": 8.4501,
+            "after": 3.1744
+          },
+          {
+            "from": "090",
+            "to": "112.5",
+            "before": 3.5638,
+            "after": 2.3341
+          },
+          {
+            "from": "112.5",
+            "to": "135",
+            "before": 9.284,
+            "after": 3.8053
+          },
+          {
+            "from": "135",
+            "to": "157.5",
+            "before": 9.1875,
+            "after": 3.4258
+          },
+          {
+            "from": "157.5",
+            "to": "180",
+            "before": 8.2896,
+            "after": 3.0706
+          },
+          {
+            "from": "180",
+            "to": "202.5",
+            "before": 5.9533,
+            "after": 2.7722
+          },
+          {
+            "from": "202.5",
+            "to": "225",
+            "before": 7.2951,
+            "after": 3.2591
+          },
+          {
+            "from": "225",
+            "to": "247.5",
+            "before": 6.5519,
+            "after": 3.2231
+          },
+          {
+            "from": "247.5",
+            "to": "270",
+            "before": 4.3369,
+            "after": 2.2995
+          },
+          {
+            "from": "270",
+            "to": "292.5",
+            "before": 3.9123,
+            "after": 2.6704
+          },
+          {
+            "from": "292.5",
+            "to": "315",
+            "before": 7.2576,
+            "after": 2.8944
+          },
+          {
+            "from": "315",
+            "to": "337.5",
+            "before": 7.6729,
+            "after": 2.9093
+          },
+          {
+            "from": "337.5",
+            "to": "000",
+            "before": 4.4744,
+            "after": 2.5092
+          }
+        ]
+      },
+      "brooch": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 7.5119,
+          "after": 1.0807,
+          "reductionPercent": 85.6129,
+          "peakBefore": 9.6894,
+          "peakAfter": 1.561
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 9.1167,
+          "after": 1.2707,
+          "reductionPercent": 86.0621,
+          "peakBefore": 12.4387,
+          "peakAfter": 2.0419
+        }
+      },
+      "pendant": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 12.2274,
+          "after": 1.5804,
+          "reductionPercent": 87.0753,
+          "peakBefore": 26.2837,
+          "peakAfter": 2.2068
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 16.2377,
+          "after": 1.9346,
+          "reductionPercent": 88.0859,
+          "peakBefore": 30.2551,
+          "peakAfter": 3.1048
+        }
+      },
+      "cuffLeft": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 8.975,
+          "after": 4.4645,
+          "reductionPercent": 50.2558,
+          "peakBefore": 15.0699,
+          "peakAfter": 8.0942
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 11.5846,
+          "after": 5.431,
+          "reductionPercent": 53.1186,
+          "peakBefore": 20.2841,
+          "peakAfter": 8.4888
+        }
+      },
+      "cuffRight": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 9.9564,
+          "after": 4.9941,
+          "reductionPercent": 49.8404,
+          "peakBefore": 18.9685,
+          "peakAfter": 7.6168
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 14.3187,
+          "after": 6.3264,
+          "reductionPercent": 55.817,
+          "peakBefore": 26.7389,
+          "peakAfter": 11.242
+        }
+      },
+      "goldLeft": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 15,
+          "before": 16.6115,
+          "after": 6.3826,
+          "reductionPercent": 61.5775,
+          "peakBefore": 37.7667,
+          "peakAfter": 10.743
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 119,
+          "before": 22.1609,
+          "after": 7.9527,
+          "reductionPercent": 64.1139,
+          "peakBefore": 38.9366,
+          "peakAfter": 12.5876
+        }
+      },
+      "goldRight": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 17.7448,
+          "after": 7.2295,
+          "reductionPercent": 59.2586,
+          "peakBefore": 35.5261,
+          "peakAfter": 11.5982
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 24.8447,
+          "after": 8.8074,
+          "reductionPercent": 64.55,
+          "peakBefore": 44.3702,
+          "peakAfter": 16.0562
+        }
+      },
+      "hands": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 7.1179,
+          "after": 3.1718,
+          "reductionPercent": 55.4395,
+          "peakBefore": 10.315,
+          "peakAfter": 4.1613
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 8.7976,
+          "after": 3.7714,
+          "reductionPercent": 57.1314,
+          "peakBefore": 13.2068,
+          "peakAfter": 5.2562
+        }
+      },
+      "knees": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 4.3756,
+          "after": 2.1496,
+          "reductionPercent": 50.8737,
+          "peakBefore": 6.5295,
+          "peakAfter": 3.1109
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 4.8998,
+          "after": 2.4067,
+          "reductionPercent": 50.8812,
+          "peakBefore": 7.1139,
+          "peakAfter": 4.2563
+        }
+      },
+      "feet": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 5.6802,
+          "after": 2.6684,
+          "reductionPercent": 53.0221,
+          "peakBefore": 8.9155,
+          "peakAfter": 3.4111
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 6.5399,
+          "after": 3.1231,
+          "reductionPercent": 52.2453,
+          "peakBefore": 11.3913,
+          "peakAfter": 4.1784
+        }
+      },
+      "tulleLeft": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 7.4047,
+          "after": 3.2515,
+          "reductionPercent": 56.089,
+          "peakBefore": 11.2808,
+          "peakAfter": 4.2713
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 8.048,
+          "after": 3.6442,
+          "reductionPercent": 54.7195,
+          "peakBefore": 16.6533,
+          "peakAfter": 4.7286
+        }
+      },
+      "tulleRight": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 6.4926,
+          "after": 3.2367,
+          "reductionPercent": 50.1479,
+          "peakBefore": 11.9749,
+          "peakAfter": 4.2055
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 7.9102,
+          "after": 3.7337,
+          "reductionPercent": 52.7985,
+          "peakBefore": 12.7722,
+          "peakAfter": 5.0174
+        }
+      },
+      "pleats": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 8.3365,
+          "after": 2.9986,
+          "reductionPercent": 64.0308,
+          "peakBefore": 14.6363,
+          "peakAfter": 3.9414
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 9.1352,
+          "after": 3.393,
+          "reductionPercent": 62.8573,
+          "peakBefore": 16.2192,
+          "peakAfter": 5.4277
+        }
+      },
+      "hemLeft": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 7.438,
+          "after": 2.8719,
+          "reductionPercent": 61.3891,
+          "peakBefore": 15.1474,
+          "peakAfter": 4.0749
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 9.7491,
+          "after": 3.3096,
+          "reductionPercent": 66.0521,
+          "peakBefore": 16.9994,
+          "peakAfter": 5.7751
+        }
+      },
+      "hemRight": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 4.0796,
+          "after": 2.1645,
+          "reductionPercent": 46.9424,
+          "peakBefore": 5.4546,
+          "peakAfter": 2.5874
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 4.7812,
+          "after": 2.3089,
+          "reductionPercent": 51.7083,
+          "peakBefore": 7.2055,
+          "peakAfter": 3.8496
+        }
+      }
+    },
+    "master": {
+      "body": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 11.9263,
+          "after": 4.7678,
+          "reductionPercent": 60.0228,
+          "peakBefore": 16.9897,
+          "peakAfter": 6.2188
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 13.97,
+          "after": 5.5095,
+          "reductionPercent": 60.5618,
+          "peakBefore": 17.2094,
+          "peakAfter": 7.2961
+        },
+        "transitions": [
+          {
+            "from": "000",
+            "to": "022.5",
+            "before": 16.9897,
+            "after": 5.5982
+          },
+          {
+            "from": "022.5",
+            "to": "045",
+            "before": 12.9033,
+            "after": 3.9081
+          },
+          {
+            "from": "045",
+            "to": "067.5",
+            "before": 9.5741,
+            "after": 4.0065
+          },
+          {
+            "from": "067.5",
+            "to": "090",
+            "before": 14.3699,
+            "after": 5.3286
+          },
+          {
+            "from": "090",
+            "to": "112.5",
+            "before": 6.7501,
+            "after": 3.9891
+          },
+          {
+            "from": "112.5",
+            "to": "135",
+            "before": 15.7273,
+            "after": 6.2188
+          },
+          {
+            "from": "135",
+            "to": "157.5",
+            "before": 15.5332,
+            "after": 5.7148
+          },
+          {
+            "from": "157.5",
+            "to": "180",
+            "before": 14.1241,
+            "after": 4.9489
+          },
+          {
+            "from": "180",
+            "to": "202.5",
+            "before": 10.8248,
+            "after": 4.4596
+          },
+          {
+            "from": "202.5",
+            "to": "225",
+            "before": 12.6204,
+            "after": 5.3617
+          },
+          {
+            "from": "225",
+            "to": "247.5",
+            "before": 11.8897,
+            "after": 5.3516
+          },
+          {
+            "from": "247.5",
+            "to": "270",
+            "before": 8.1815,
+            "after": 3.7747
+          },
+          {
+            "from": "270",
+            "to": "292.5",
+            "before": 6.6957,
+            "after": 3.9897
+          },
+          {
+            "from": "292.5",
+            "to": "315",
+            "before": 12.8546,
+            "after": 4.7781
+          },
+          {
+            "from": "315",
+            "to": "337.5",
+            "before": 13.5377,
+            "after": 4.8626
+          },
+          {
+            "from": "337.5",
+            "to": "000",
+            "before": 8.2453,
+            "after": 3.994
+          }
+        ]
+      },
+      "brooch": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 18.5152,
+          "after": 1.951,
+          "reductionPercent": 89.4628,
+          "peakBefore": 23.9673,
+          "peakAfter": 2.6023
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 21.2617,
+          "after": 2.2549,
+          "reductionPercent": 89.3946,
+          "peakBefore": 27.1097,
+          "peakAfter": 3.0273
+        }
+      },
+      "pendant": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 23.9925,
+          "after": 2.839,
+          "reductionPercent": 88.1672,
+          "peakBefore": 42.4596,
+          "peakAfter": 4.0706
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 29.562,
+          "after": 3.2652,
+          "reductionPercent": 88.9547,
+          "peakBefore": 47.2118,
+          "peakAfter": 4.4065
+        }
+      },
+      "cuffLeft": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 16.7059,
+          "after": 8.0333,
+          "reductionPercent": 51.9138,
+          "peakBefore": 26.7074,
+          "peakAfter": 11.4982
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 21.0195,
+          "after": 9.5527,
+          "reductionPercent": 54.5531,
+          "peakBefore": 31.3529,
+          "peakAfter": 12.5785
+        }
+      },
+      "cuffRight": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 18.8788,
+          "after": 9.3935,
+          "reductionPercent": 50.2432,
+          "peakBefore": 31.4586,
+          "peakAfter": 14.1622
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 25.1512,
+          "after": 11.4974,
+          "reductionPercent": 54.2869,
+          "peakBefore": 38.0918,
+          "peakAfter": 18.4242
+        }
+      },
+      "goldLeft": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 28.6704,
+          "after": 13.0062,
+          "reductionPercent": 54.6353,
+          "peakBefore": 51.9422,
+          "peakAfter": 16.05
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 35.7416,
+          "after": 14.9753,
+          "reductionPercent": 58.1011,
+          "peakBefore": 53.6494,
+          "peakAfter": 20.278
+        }
+      },
+      "goldRight": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 15,
+          "before": 33.4897,
+          "after": 16.4746,
+          "reductionPercent": 50.8069,
+          "peakBefore": 55.2687,
+          "peakAfter": 26.7235
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 119,
+          "before": 42.6301,
+          "after": 18.8634,
+          "reductionPercent": 55.751,
+          "peakBefore": 63.8603,
+          "peakAfter": 30.8106
+        }
+      },
+      "hands": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 12.5594,
+          "after": 5.6518,
+          "reductionPercent": 54.9996,
+          "peakBefore": 17.4154,
+          "peakAfter": 6.913
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 15.1965,
+          "after": 6.3965,
+          "reductionPercent": 57.9081,
+          "peakBefore": 21.6519,
+          "peakAfter": 7.9187
+        }
+      },
+      "knees": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 6.8755,
+          "after": 3.4224,
+          "reductionPercent": 50.2241,
+          "peakBefore": 9.9845,
+          "peakAfter": 4.2748
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 7.5234,
+          "after": 3.7471,
+          "reductionPercent": 50.1946,
+          "peakBefore": 10.4243,
+          "peakAfter": 5.5109
+        }
+      },
+      "feet": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 10.8459,
+          "after": 4.9763,
+          "reductionPercent": 54.1188,
+          "peakBefore": 16.077,
+          "peakAfter": 6.3621
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 12.3663,
+          "after": 5.6768,
+          "reductionPercent": 54.0948,
+          "peakBefore": 18.6917,
+          "peakAfter": 6.9751
+        }
+      },
+      "tulleLeft": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 12.6355,
+          "after": 5.0819,
+          "reductionPercent": 59.781,
+          "peakBefore": 17.2517,
+          "peakAfter": 6.2453
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 13.3612,
+          "after": 5.6973,
+          "reductionPercent": 57.3598,
+          "peakBefore": 23.9926,
+          "peakAfter": 7.0557
+        }
+      },
+      "tulleRight": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 11.8168,
+          "after": 5.3272,
+          "reductionPercent": 54.9187,
+          "peakBefore": 20.7885,
+          "peakAfter": 6.6926
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 13.9305,
+          "after": 6.096,
+          "reductionPercent": 56.2401,
+          "peakBefore": 21.7365,
+          "peakAfter": 7.636
+        }
+      },
+      "pleats": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 13.6517,
+          "after": 4.3309,
+          "reductionPercent": 68.2758,
+          "peakBefore": 21.1388,
+          "peakAfter": 5.6879
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 14.8688,
+          "after": 4.9365,
+          "reductionPercent": 66.7997,
+          "peakBefore": 23.6068,
+          "peakAfter": 7.0097
+        }
+      },
+      "hemLeft": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 10.871,
+          "after": 4.0868,
+          "reductionPercent": 62.4061,
+          "peakBefore": 20.4127,
+          "peakAfter": 6.0238
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 13.8901,
+          "after": 4.7987,
+          "reductionPercent": 65.4524,
+          "peakBefore": 22.3594,
+          "peakAfter": 8.2219
+        }
+      },
+      "hemRight": {
+        "adjacent": {
+          "pairs": 16,
+          "improved": 16,
+          "before": 6.4713,
+          "after": 3.0941,
+          "reductionPercent": 52.188,
+          "peakBefore": 8.8473,
+          "peakAfter": 3.816
+        },
+        "allPairs": {
+          "pairs": 120,
+          "improved": 120,
+          "before": 7.4315,
+          "after": 3.3232,
+          "reductionPercent": 55.2827,
+          "peakBefore": 10.4113,
+          "peakAfter": 4.7056
+        }
+      }
+    }
+  },
+  "psd": [
+    {
+      "id": "000",
+      "name": "000°  ·  正上",
+      "hidden": false,
+      "rgba": "38afacfe6e8c8c4962d368a5473a7f1c1a3e0256b1bec779b1dcac8028eb8f89"
+    },
+    {
+      "id": "022.5",
+      "name": "022.5°  ·  上偏右",
+      "hidden": true,
+      "rgba": "386ed870748f181418b2354e64121d198ab8847bd842df99fa887c2a0a2b99bb"
+    },
+    {
+      "id": "045",
+      "name": "045°  ·  右上",
+      "hidden": true,
+      "rgba": "d46fcbc86b2f5c5c40d6b03b4a515000c06d10bf93d5291a7a4bbaa3f4bb93b7"
+    },
+    {
+      "id": "067.5",
+      "name": "067.5°  ·  右偏上",
+      "hidden": true,
+      "rgba": "c7f84fdb8efe1ee1589a5f85c681f6b03102b629c1a15a68c7a0d92d0e8116a4"
+    },
+    {
+      "id": "090",
+      "name": "090°  ·  正右",
+      "hidden": true,
+      "rgba": "77b8d9dc3945525ba10780ee1a25c2ee535ec30edaa1784a941a90f5b5c32916"
+    },
+    {
+      "id": "112.5",
+      "name": "112.5°  ·  右偏下",
+      "hidden": true,
+      "rgba": "7fb24d8de443d725d3aa6aac946ecb4bde02639b6053d2d2ebaeb3fc02bf54d9"
+    },
+    {
+      "id": "135",
+      "name": "135°  ·  右下",
+      "hidden": true,
+      "rgba": "c61ab2b30828c2ad28c78a6f0a5e15965e3b8a4aa7f1ba141e838e6ae3746017"
+    },
+    {
+      "id": "157.5",
+      "name": "157.5°  ·  下偏右",
+      "hidden": true,
+      "rgba": "ad52cd15921a55caa9b06f1dd3784092b11ecceb758238b3406ee25ea20dcad4"
+    },
+    {
+      "id": "180",
+      "name": "180°  ·  正下",
+      "hidden": true,
+      "rgba": "561134d1017bf4c7f3de0edef13cf9306d6a7dbf82261ffc6679c760e756f5ce"
+    },
+    {
+      "id": "202.5",
+      "name": "202.5°  ·  下偏左",
+      "hidden": true,
+      "rgba": "81845b89008a78302697dc87588a0ab6d5315cbb9faef00d830daa0926d07c55"
+    },
+    {
+      "id": "225",
+      "name": "225°  ·  左下",
+      "hidden": true,
+      "rgba": "194433b5c48385ed9cd597412ee3f79ead592e824bd6dd2393b25eb791702b16"
+    },
+    {
+      "id": "247.5",
+      "name": "247.5°  ·  左偏下",
+      "hidden": true,
+      "rgba": "3463caf4a398531cbee90b61451c2ad12d7e05da4d0bbcc6827b6a74e6408bc7"
+    },
+    {
+      "id": "270",
+      "name": "270°  ·  正左",
+      "hidden": true,
+      "rgba": "0044d0f9512d07a02dc0478e12904789cd609f8ba5930b5b26d28c817e32aac7"
+    },
+    {
+      "id": "292.5",
+      "name": "292.5°  ·  左偏上",
+      "hidden": true,
+      "rgba": "ecd628b210199262fe12cc2e55855eb86961d55077675fde5361aab83e2c07eb"
+    },
+    {
+      "id": "315",
+      "name": "315°  ·  左上",
+      "hidden": true,
+      "rgba": "3a3730d7c5483666129453d76428c83c85990b65177c99e562d0ef61a97f5527"
+    },
+    {
+      "id": "337.5",
+      "name": "337.5°  ·  上偏左",
+      "hidden": true,
+      "rgba": "c520b5d3e579d9d2a5167396d89e02b3078f977d0248789364161ecfbfef7c28"
+    }
+  ]
+}
