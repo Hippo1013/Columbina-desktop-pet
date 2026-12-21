@@ -6,7 +6,7 @@
 
 <img src="docs/media/waving.gif" alt="哥伦比娅歪头挥手" width="220">
 
-**[下载离线工作台](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/Columbina.html)　·　[下载桌宠图集](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/spritesheet.png)　·　[构建说明](docs/build.md)**
+**[导入GPT桌宠说明](#chatgpt-桌宠导入)　·　[下载离线工作台](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/Columbina.html)**
 
 </div>
 
@@ -34,7 +34,7 @@
 
 ## ChatGPT 桌宠导入
 
-在支持自定义桌宠的 ChatGPT 工作模式中，上传下载好的原始 `spritesheet.png`，然后发送下面这段话。
+先下载 [spritesheet.png](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/spritesheet.png)，再把原图上传到支持自定义桌宠的 ChatGPT 工作模式中，发送下面这段话。
 
 > 请将附件作为已有的 v2 桌宠图集直接导入并启用。名字用 Columbina，描述用「原神角色哥伦比娅」。请保留原图、九组动作和 16 个跟随方向。
 
