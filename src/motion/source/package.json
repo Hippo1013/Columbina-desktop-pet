@@ -1,7 +1,6 @@
 {
-  "name": "columbina-stage-2",
+  "name": "columbina-motion",
   "private": true,
-  "version": "2.3.0",
   "scripts": {
     "build": "node build.cjs",
     "parts": "node cut.cjs",

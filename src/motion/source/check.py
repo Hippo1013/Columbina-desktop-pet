@@ -1,4 +1,4 @@
-"""复核第一、二阶段帧与预览。使用 Pillow；可选传入 ChatGPT 桌宠技能的 scripts 目录。"""
+"""复核动作帧与预览。使用 Pillow；可选传入 ChatGPT 桌宠技能的 scripts 目录。"""
 from pathlib import Path
 import os, sys, json, hashlib, subprocess
 from PIL import Image,ImageSequence,ImageOps

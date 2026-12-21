@@ -8,7 +8,7 @@ const hints=[
  '眉尾低垂，双手向膝头收紧。先垂下羽翼，再轻轻抖一下。',
  '第 3 帧敲到三角铁。棒尖弹开后，三角铁在吊带下回摆，圆口舒展成笑口，再合嘴浅笑。',
  '捏住眼罩往下拉，睁开双眼静静地看着你，再把眼罩戴好。',
- '肩颈、羽翼和发穗随呼吸轻轻起伏。第一帧保留 A 版待机原貌。',
+ '肩颈、羽翼和发穗随呼吸轻轻起伏。',
  '肩膀与双手保持原位，头向两侧轻摇，发穗晚半拍回落。',
  '微微收身后展翼升空，最高离地 24 像素，落座回到待机。',
  '向右飘行时长发向左扬起，双足轻摆，羽尖随身体起伏。',
@@ -54,7 +54,7 @@ function thumbs(){
  s.ms.forEach((ms,i)=>{
    const button=document.createElement('button')
    button.className='frame num'
-   button.title='第 '+(i+1)+' 帧'+(approved(id)===i?' · 验收定稿':'')
+   button.title='第 '+(i+1)+' 帧'+(approved(id)===i?' · 关键帧':'')
    if(approved(id)===i)button.dataset.approved=''
    button.setAttribute('aria-label','查看第 '+(i+1)+' 帧，'+ms+' 毫秒')
    button.append(cell(id,i))
@@ -67,7 +67,7 @@ function updateInfo(){
  const s=states[id]
  const info=s.ms.length+' 帧 · '+(span(id)/1000).toFixed(2)+' 秒'
  $('anchor').hidden=approved(id)<0
- $('anchor').textContent=id==='idle'?'待机 A':'定稿帧'
+ $('anchor').textContent=id==='idle'?'待机':'关键帧'
  $('clipName').textContent=s.label
  $('info').textContent=info
  $('stateTag').textContent=(actual?'192 × 208':'高清')+'  ·  '+s.label
@@ -202,7 +202,7 @@ async function ready(){
    if(data.length!==n)throw Error('图层长度不匹配')
    engine=StageAnimations.instantiate(BOOK.model,textures,BOOK.conf,extra)
    $('smooth').disabled=false;stamp=performance.now();draw()
- }catch(err){console.warn(err);$('smooth').title='当前浏览器无法解压骨骼素材，请使用新版浏览器。'}
+ }catch(err){console.warn(err);$('smooth').title='当前浏览器无法解压骨骼素材，请使用支持解压功能的浏览器。'}
 }
 function setMode(m){
  const p=phase();mode=m;point(p)

@@ -1,6 +1,6 @@
-/* 从未改动的底图、动作轨和原始分层复原修改前的图集。
- * 以锁定的原图集哈希作独立基准，不需要保存另一套旧版图像。
- * 每个 192 × 208 像素格的可变区域只来自新增发束的 7 × 7 子像素覆盖。 */
+/* 根据底图、动作轨和分层生成基准图集。
+ * 以图集哈希作独立基准。
+ * 每个 192 × 208 像素格的可变区域只来自发束的 7 × 7 子像素覆盖。 */
 'use strict'
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
 const r=path.dirname(__dirname),s=path.join(r,'../motion')

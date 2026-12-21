@@ -81,8 +81,8 @@ function build(full=false){
  const raw=arr=>zlib.deflateSync(Buffer.concat(arr),{level:7}).toString('base64')
  if(!full){
    let html=prepare(src('view.html',S),assets,false)
-   save(D,'Columbina-Stage3.html',html)
-   console.log('Stage 3',Buffer.byteLength(html))
+   save(D,'Columbina-look.html',html)
+   console.log('Look',Buffer.byteLength(html))
  }else{
    const {model,images,extra}=readScene()
    const view=exportHTML({model,book:extra.book,raw:raw([...images,...Object.values(extra.textures).flat()])})

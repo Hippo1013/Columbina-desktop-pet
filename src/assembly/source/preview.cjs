@@ -61,7 +61,6 @@ function rowPanel(id,i,poses=images){
  g.setLineDash([2,6]);circ(g,236,262,191,'#c99eb7',true);g.setLineDash([])
  star(g,79,159,7,'#c892ad');star(g,385,379,6,'#cba4b4')
  text(g,'Columbina',37,42,rom(22),wine,'left')
- text(g,'A2.3',430,42,rom(17),muted,'right')
  art(g,id,i,68,74,336,poses)
  if(id==='look'){
     let angle=i*Math.PI/8
@@ -90,7 +89,6 @@ function contact(){
  const width=1000,h=107,canvas=createCanvas(width,h*11+93),g=canvas.getContext('2d')
  fill(g,'#f8f6f7',0,0,width,canvas.height)
  text(g,'哥伦比娅',24,42,font(29),ink,'left')
- text(g,'A2.3',164,43,rom(21),wine,'left')
  text(g,'57 帧动作   ·   1 帧静止   ·   16 个朝向',975,42,ui(17),muted,'right')
  ;[...order,'look','look'].forEach((id,j)=>{
    let y=75+h*j
@@ -101,7 +99,7 @@ function contact(){
      let x=145+105*k,idx=j===10?8+k:k
      if(!j&&k===6){
        art(g,'neutral',0,x+5,y-4,92)
-       text(g,'A',x+9,y+15,rom(16),wine)
+       text(g,'静',x+9,y+15,rom(16),wine)
      }else if(idx<images[id].length){
        if(id==='look')text(g,idx*22.5+'°',x+13,y+12,rom(11),wine)
        art(g,id,idx,x+5,y-4,92)
@@ -120,9 +118,9 @@ function stills(){
   text(g,label(id),x+108,217,font(18),ink)
   text(g,'第 '+(i+1)+' 帧   ·   '+total(duration(id).slice(0,i))+' ms',x+108,244,ui(13),muted)
  })
- save('定稿四帧.png',canvas.toBuffer('image/png'))
+ save('动作四帧.png',canvas.toBuffer('image/png'))
 }
-// 双辫同位置对照。沿用同一眼神与口型，只切换远侧发束。
+// 图层合成检查。
 async function compareBraids(){
  const {extra}=fromSource('./build.cjs').readScene()
  const list=[['neutral','待机与回中'],['waving','歪头挥手'],['running','轻敲三角铁'],['review','双眼偷看']]
@@ -132,7 +130,7 @@ async function compareBraids(){
  for(let row=0;row<2;row++){
    const y=58+row*339
    fill(g,row?'#854860':'#eee4e9',12,y,60,325,17)
-   Array.from(row?'双辫':'原稿').forEach((c,j)=>text(g,c,42,y+144+j*35,font(25),row?'#fffafa':wine))
+   Array.from(row?'合成':'底图').forEach((c,j)=>text(g,c,42,y+144+j*35,font(25),row?'#fffafa':wine))
  }
  for(const [i,[id,title]] of list.entries()){
    const x=86+i*323
@@ -148,7 +146,7 @@ async function compareBraids(){
      g.restore()
    }
  }
- save('双辫对比.png',canvas.toBuffer('image/png'))
+ save('图层合成对照.png',canvas.toBuffer('image/png'))
 }
 async function main(){
  if(yes)fs.mkdirSync(yes,{recursive:true})

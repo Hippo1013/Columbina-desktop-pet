@@ -12,7 +12,7 @@ const {width,height}=base,model=req('../layers/base.json')
 assert.equal(width,model.width);assert.equal(height,model.height)
 const still=compose('idle',base,dims.left,dims.top).composite
 // 原始 PSD 来自 32 层的合成结果，和单独的 PNG 有亚像素与透明度差异。
-// 优先使用原始 PSD 的合成预览。缺少早期工程时用已有待机动作底图。
+// 优先使用原始 PSD 的合成预览。缺少 PSD 时用已有待机动作底图。
 const plane=new PNG({width,height})
 PNG.bitblt(PNG.sync.read(fs.readFileSync(path.join(s,'refs/neutral.png'))),plane,dims.left,dims.top,width,height,0,0)
 const sourcePSD=process.argv[3]
@@ -54,7 +54,7 @@ for(const l of model.layers){
  layers.push({id:l.id,sha256:hash(p)})
 }
 const children=[...back,...groups.values(),...front]
-const dir=path.join(r,'artwork'),stem=path.join(dir,'00-待机-A')
+const dir=path.join(r,'artwork'),stem=path.join(dir,'00-待机')
 fs.mkdirSync(dir,{recursive:true})
 const psd=writePsdBuffer({width,height,children,imageData:composite},{noBackground:true,compress:true,generateThumbnail:false})
 fs.writeFileSync(stem+'.psd',psd);fs.writeFileSync(stem+'.png',png(still))
@@ -71,4 +71,4 @@ const result={source:path.basename(process.argv[2]),originalSha256:hash({data:so
  pngSha256:hash({data:fs.readFileSync(stem+'.png')}),psdSha256:hash({data:psd}),groups:groups.size,matchingLayers:layers.length,
  braidLayers:front.length+back.length,psdBase:sourcePSD?path.basename(sourcePSD):'refs/neutral.png',compositeVerified:true,layers}
 fs.writeFileSync(path.join(r,'qa/artwork.json'),JSON.stringify(result,null,2)+'\n')
-console.log('待机 A',result.size,outputs.length,'层')
+console.log('待机',result.size,outputs.length,'层')

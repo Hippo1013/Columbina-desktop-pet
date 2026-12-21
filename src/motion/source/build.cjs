@@ -39,7 +39,7 @@ function apng(cells,durations){
  })
  return Buffer.concat([...parts,block('IEND')])
 }
-// 固定之前的全局色表，增加发束不会导致整帧重新量化。
+// 固定全局色表，避免图层合成时整帧重新量化。
 function paletteFor(key){
  const table=require('./gif-palettes.json')[key]
  if(!table)return null
@@ -185,7 +185,7 @@ function build(){
   }
   const rest=clips.idle[0]
   assert.equal(hash(rest),hash(clips.jumping.at(-1)),'落座姿势与待机不符')
-  assert.equal(hash(rest),hash(api.cell(PNG.sync.read(output.get('keyframes/neutral.png')))),'与 A2.3 静止姿势不符')
+  assert.equal(hash(rest),hash(api.cell(PNG.sync.read(output.get('keyframes/neutral.png')))),'与 静止姿势不符')
   output.set('neutral.png',png(rest))
   const seq=['idle','jumping','idle']
   const cells=seq.flatMap(k=>clips[k]),ms=seq.flatMap(k=>conf.states[k].ms)
@@ -193,7 +193,7 @@ function build(){
   output.set('preview/idle-jump-idle.gif',gif(cells,ms,'idle-jump-idle'))
   output.set('qa/metrics.json',JSON.stringify(metrics,null,2)+'\n')
  }
- if(!process.argv.includes('--frames'))output.set('Columbina-Stage2.html',exportHTML(scene))
+ if(!process.argv.includes('--frames'))output.set('Columbina-motion.html',exportHTML(scene))
  for(const [p,data] of output) {
    const fn=file(p)
    fs.mkdirSync(path.dirname(fn),{recursive:true})

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""哥伦比娅 A2.3 的本地构建入口。只读源工程，所有产物写入新的目录。"""
+"""哥伦比娅 的本地构建入口。只读源工程，所有产物写入新的目录。"""
 from pathlib import Path
 import argparse
 import hashlib
@@ -97,7 +97,7 @@ def rebuild(output, scripts, check, movie):
     if not __debug__:
         raise SystemExit('请使用默认的 Python 模式，保留检查断言')
     if not shutil.which('node'):
-        raise SystemExit('请安装 Node.js 22.2 或更新版本')
+        raise SystemExit('请安装 Node.js 22.2 及以上')
     if scripts and not (scripts / 'assemble_extended_atlas.py').is_file():
         raise SystemExit('--scripts 应指向桌宠技能的 scripts 目录')
     if movie and not all(shutil.which(os.environ.get(k.upper(), k)) for k in ('ffmpeg', 'ffprobe')):

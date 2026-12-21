@@ -1,7 +1,7 @@
 {
   "tool": "内置 image_gen",
   "transparent_background": true,
-  "source": "哥伦比娅-A2.3-定稿.png，用户提供的侧面参考、原画分层和本地姿态示意图",
+  "source": "assets/character.png，用户提供的侧面参考、原画分层和本地姿态示意图",
   "outputs": [
     {
       "file": "poses/left-45.png",

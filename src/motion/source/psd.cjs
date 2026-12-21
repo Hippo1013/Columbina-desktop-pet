@@ -26,7 +26,7 @@ for(let [idx,id] of ['waving','failed','running','review'].entries()){
  const children=[
   {name:'动作原件  ·  关节与位置见 parts.json',hidden:true,opened:true,children:layers},
   ...back,
-  {name:'验收定稿  ·  '+states[id].label+'  ·  F0'+(states[id].anchor+1),left:0,top:0,imageData:origin},
+  {name:'关键帧  ·  '+states[id].label+'  ·  F0'+(states[id].anchor+1),left:0,top:0,imageData:origin},
   ...front
  ]
  const data=writePsdBuffer({width,height,children,imageData:composite},{noBackground:true,compress:true,generateThumbnail:false})

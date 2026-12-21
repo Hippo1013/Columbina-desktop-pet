@@ -14,7 +14,7 @@
 </div>
 <canvas id="lookSprite" width="192" height="208" aria-label="移动鼠标或触摸拖动可转头，点一下锁定方向"></canvas>
 <div id="pointerLight" hidden><svg viewBox="0 0 26 26"><path d="M13 0Q13 13 26 13Q13 13 13 26Q13 13 0 13Q13 13 13 0Z" stroke="none" fill="currentColor"/></svg></div>
-<div class="below"><span id="guide"><svg viewBox="0 0 24 24"><path d="m5 4 5 17 3-8 7-2Z"/><path d="m13 14 6 6"/></svg><span id="touchGuide">移动鼠标转头，轻点锁定</span></span><span id="directionTag" class="num">待机 A</span></div>
+<div class="below"><span id="guide"><svg viewBox="0 0 24 24"><path d="m5 4 5 17 3-8 7-2Z"/><path d="m13 14 6 6"/></svg><span id="touchGuide">移动鼠标转头，轻点锁定</span></span><span id="directionTag" class="num">待机</span></div>
 </div>
 <div class="bar followBar">
 <div class="trackBtns">
@@ -22,7 +22,7 @@
  <button id="watch" aria-pressed="false" title="按顺时针循环播放（空格）"><svg viewBox="0 0 24 24"><path d="M19 11a7.5 7.5 0 1 0-2 7M20 4l-.5 7-6-2"/></svg><span>绕一圈</span></button>
  <button id="pinView" aria-pressed="false" title="保持当前方向"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>锁定</button>
 </div>
-<button id="homeLook" title="回到原版待机（Home）">待机 A</button>
+<button id="homeLook" title="回到待机（Home）">待机</button>
 </div>
 </section>
 <aside class="panel lookControls">
@@ -30,7 +30,7 @@
  <div id="compass">
    <div class="compassTrack"></div>
    <div id="needle" hidden></div>
-   <button id="readAngle" aria-label="回到待机 A"><strong id="degree">A</strong><span id="bearing">待机</span></button>
+   <button id="readAngle" aria-label="回到待机"><strong id="degree">—</strong><span id="bearing">待机</span></button>
  </div>
  <div class="sensitivity">
   <div class="cap"><h2>方向权重</h2><button id="resetGain">恢复默认</button></div>

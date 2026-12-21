@@ -1,4 +1,4 @@
-/* 沿用 A2.3-Idle 的骨骼坐标、三角网格渲染与 7 倍采样，供新动作和播放器共用。 */
+/* 共用待机动作的骨骼坐标、三角网格渲染与 7 倍采样，供新动作和播放器共用。 */
 (function (scope) {
 'use strict'
 const dims={width:1344,height:1456,left:35,top:161,cellWidth:192,cellHeight:208}

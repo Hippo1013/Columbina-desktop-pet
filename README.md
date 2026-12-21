@@ -36,7 +36,7 @@
 
 先下载 [spritesheet.png](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/spritesheet.png)，再把原图上传到支持自定义桌宠的 ChatGPT 工作模式中，发送下面这段话。
 
-> 请将附件作为已有的 v2 桌宠图集直接导入并启用。名字用 Columbina，描述用「原神角色哥伦比娅」。请保留原图、九组动作和 16 个跟随方向。
+> 请将附件作为桌宠图集直接导入并启用。名字用 Columbina，描述用「原神角色哥伦比娅」。请保留原图、九组动作和 16 个跟随方向。
 
 请保留 PNG 的透明通道和原始尺寸。若当前客户端没有桌宠功能，仍可使用离线工作台。网页本身不会修改账户设置。
 
@@ -49,7 +49,7 @@
 | [src/motion](src/motion/) | 动作图层、关键姿势、逐帧时长和动画逻辑 |
 | [src/look](src/look/) | 16 向全身原画、定位点和鼠标跟随逻辑 |
 | [src/assembly](src/assembly/) | 图集编码、预览导出与完整性检查 |
-| [tests](tests/) | 已验收版本的像素校验值和分层记录 |
+| [tests](tests/) | 成品的像素校验值和分层记录 |
 
 从源码重建请参阅[环境配置、动作参数与回归检查](docs/build.md)。只想使用桌宠可以直接下载[发布文件](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest)。
 

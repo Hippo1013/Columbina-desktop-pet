@@ -76,15 +76,15 @@ function mark(which,ang){
    const a=el('downloadLook')
    a.href=bytes(TRACK.frames[f]);a.download='Columbina-'+f+'.png'
    a.textContent=which<0?'保存待机帧':'保存方向帧'
-   a.title=which<0?'待机原位 A':'图集 '+Number(f)+'° 方向帧 · 192 × 208'
+   a.title=which<0?'待机原位':'图集 '+Number(f)+'° 方向帧 · 192 × 208'
    el('bearing').textContent=which<0?'待机':chinese[which]
    box.dataset.cell=f
  }
- const nm=which<0?'A':(+ang.toFixed(1)%360)+'°'
+ const nm=which<0?'—':(+ang.toFixed(1)%360)+'°'
  el('degree').textContent=nm
  el('needle').hidden=which<0
  if(which>=0)el('needle').style.transform='rotate('+ang+'deg)'
- el('directionTag').textContent=which<0?'待机 A':chinese[which]+' · '+nm
+ el('directionTag').textContent=which<0?'待机':chinese[which]+' · '+nm
  el('lookFoot').textContent=(g.native?'图集原帧 · 192 × 208 像素':'高清原画 · 点「原尺寸」查看图集像素')+(g.fluid?' · 逐格转向':'')
 }
 function draw(now){

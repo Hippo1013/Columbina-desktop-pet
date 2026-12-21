@@ -2,7 +2,7 @@
 
 ## 开发环境
 
-使用 Node.js 22.2 或更高版本、npm 和 Python 3.13。生成中文预览图需要中文字体。以下命令在仓库根目录运行，适用于 macOS 和 Linux。
+使用 Node.js 22.2 及以上、npm 和 Python 3.13。生成中文预览图需要中文字体。以下命令在仓库根目录运行，适用于 macOS 和 Linux。
 
 ```sh
 python3 -m venv .venv
@@ -12,7 +12,7 @@ npm ci --prefix src/motion/source
 python build.py --output build/release --check
 ```
 
-首次安装依赖需要网络。重建直接读取本地画稿，无需生成图片或登录账户。输出路径必须为空或尚不存在。修改原画或动作时可用 `python build.py --output build/experiment` 在新目录生成实验版，省略与定稿的比对。
+首次安装依赖需要网络。重建直接读取本地画稿，无需生成图片或登录账户。输出路径必须为空或尚不存在。修改原画或动作时可用 `python build.py --output build/experiment` 在新目录预览效果，跳过与成品的比对。
 
 ## 构建产物
 
@@ -48,19 +48,15 @@ python build.py --output build/release --check
 
 ## 美术与动作参数
 
-1. [分层目录](../src/motion/layers/) 包含待机基础 32 层和另外四组姿势的 46 个图层。四份动作 PSD 供绘图软件编辑，构建读取透明 PNG、图层坐标和动作参数。若有改图，请按原尺寸和偏移导回对应的 PNG，同时同步定稿帧。
-2. [动作参数](../src/motion/motion.json) 控制帧序、支点变化和时长。每个新动作的 anchor 从 0 起算，直接对应已确认的姿势。轻敲三角铁使用 states.running.voice 的宽度、高度、嘴角和舌面参数，balanceX 和 balanceY 仅补偿形状变化造成的视觉中心偏差。图集格式及客户端节奏固定，调整幅度时请保留行号和帧数。
-   摘眼罩使用 `states.review.keys.glance` 控制视线。六帧均设为原第 5 帧的 `-1`。[动作导出器](../src/motion/source/build.cjs)在第 3 帧的原画上合成眼白与虹膜，保证高清定稿和图集采用同一视线。特写动图从六张高清帧的相同区域裁出，保留每帧时长。
-3. [全身原稿](../src/look/source/artwork/full/)由 16 张独立的透明图片组成。[生成记录](../src/look/source/artwork/full.json)列出参考图、原始输出文件名和提示词。重建时直接读这些 PNG，无需联网生图。0° 先由[颈部微调](../src/look/source/neck.cjs)对原稿局部修订一次，构建不读取上次修订后的图片。
-4. [定位点](../src/look/source/poses.json)中每个方向的 pin、hands、knees、toes、hemL、hemR 等坐标均相对于对应原画。[画幅适配](../src/look/source/fit.cjs)以胸针对齐整幅图，在同一张画上校准姿势与边缘。[分层导出](../src/look/source/psd.cjs)将 16 张适配稿写入一份 PSD。PSD 可用来对照和绘制，构建的输入仍然是全身原稿与定位参数。替换原稿时需核对画幅和定位点，同步更新文件校验值。若调整颈部修订量，还需复核并更新 [verify.cjs](../src/look/source/verify.cjs) 中对应的像素范围与计数。
-5. [身体偏移表](../src/look/source/body-offsets.json)对应除 0° 外的 15 张全身原稿。origin 和 step 使用 7 倍画布的像素单位。每行由若干水平、垂直偏移对组成，除以 unitsPerPixel 得到高清像素偏移。正值表示采样位置向右或向下。profile 和 chin 使用 192 × 208 图集坐标，控制身体修订的上边界。[局部适配](../src/look/source/body.cjs)用三次样条平滑过渡，在画幅适配时合并采样。更换原画后应重新核对相应的定位点、偏移和下巴边界。
-6. [胸饰组件](../src/look/source/ornament.cjs)从 0° 高清稿取样，限定在胸花至月牙的内部和柔化边缘，保留原有透明度。组件在导出前合入各方向图层。[身体检查](../src/look/source/body-review.cjs)用相同的原画、颈部修订和初步定位重现对照组，输出 qa/body.json 和 preview/身体细节对比.gif。换帧统计同时覆盖原尺寸和 7 倍稿。
-
-[远侧发束](../src/motion/source/braid.js) 使用原有侧发、发穗和菱扣图层。动作生成后再叠加第二条辫子。[立绘导出器](../src/assembly/source/artwork.cjs) 使用 assets 中的原画和 PSD 复现半透明边缘。
+- [动作图层](../src/motion/layers/) 与 [动作参数](../src/motion/motion.json) 控制姿势、支点和时长。编辑图层后，按原尺寸和偏移导出透明 PNG，保留行号和帧数。每组动作的 `anchor` 从 0 起算。
+- [动作导出器](../src/motion/source/build.cjs) 根据 `states.running.voice` 控制三角铁动作的口型，根据 `states.review.keys.glance` 控制摘眼罩时的视线。
+- [全身原画](../src/look/source/artwork/full/) 包含 16 张独立的透明图片。[定位点](../src/look/source/poses.json) 使用对应原画的像素坐标。[画幅适配](../src/look/source/fit.cjs) 以胸针对齐各个方向。
+- [身体偏移表](../src/look/source/body-offsets.json) 控制其余 15 个朝向与正上方原画的对齐。更换原画后应重新核对定位点、偏移和下巴边界。
+- [立绘导出器](../src/assembly/source/artwork.cjs) 使用 assets 中的原画和 PSD 复现半透明边缘。
 
 ## 回归检查
 
-`--check` 以 [定稿记录](../tests/reference.json) 为基准，按解码后的像素校验 57 张动作帧、5 张关键姿势、16 张朝向帧、16 张高清方向稿和正面颈部修订稿。同时比对分层信息、身体取样结果、布局和完整图集。通过时 `differentPixels` 为 0。图集和网页的字节一致性单独记录为 `identicalBytes` 和 `identicalHTML`，编码库版本可能影响这两项。
+`--check` 以 [基准记录](../tests/reference.json) 为基准，按解码后的像素校验 57 张动作帧、5 张关键姿势、16 张朝向帧、16 张高清方向稿和正面抬头图。同时比对分层信息、身体取样结果、布局和完整图集。通过时 `differentPixels` 为 0。图集和网页的字节一致性单独记录为 `identicalBytes` 和 `identicalHTML`，编码环境可能影响这两项。
 
 可选参数如下。
 
