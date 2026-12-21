@@ -6,7 +6,7 @@
 
 <img src="docs/media/waving.gif" alt="哥伦比娅歪头挥手" width="220">
 
-**[导入GPT桌宠说明](#chatgpt-桌宠导入)　·　[下载离线工作台](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/Columbina.html)**
+**[导入GPT桌宠说明](#chatgpt-桌宠导入)　·　[下载离线预览页面](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/Columbina.html)**
 
 </div>
 
