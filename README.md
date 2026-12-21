@@ -6,7 +6,7 @@
 
 <img src="docs/media/look.gif" alt="哥伦比娅戴着眼罩，沿鼠标方向转头环视" width="220">
 
-**[下载离线工作台](https://github.com/Hippo1013/Columbina/releases/latest/download/Columbina.html)　·　[下载桌宠图集](https://github.com/Hippo1013/Columbina/releases/latest/download/spritesheet.png)　·　[构建说明](docs/build.md)**
+**[下载离线工作台](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/Columbina.html)　·　[下载桌宠图集](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/spritesheet.png)　·　[构建说明](docs/build.md)**
 
 </div>
 
@@ -30,7 +30,7 @@
 
 - **鼠标跟随**　绕角色移动鼠标，或在触摸屏上拖动。轻点可锁定方向，再点解锁。切换「图集 16 向」和「平滑跟随」，可以观察相邻朝向的过渡。
 - **动作播放**　在动作面板按数字键 `1` 至 `9` 切换动作，空格暂停或继续，左右方向键逐帧查看。
-- **细节查看**　切换到原尺寸，观察敲击时的口型和摘眼罩时的视线。也可以下载 [动作与环视短片](https://github.com/Hippo1013/Columbina/releases/latest/download/Columbina.mp4)。
+- **细节查看**　切换到原尺寸，观察敲击时的口型和摘眼罩时的视线。也可以下载 [动作与环视短片](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/Columbina.mp4)。
 
 ## ChatGPT 桌宠导入
 
@@ -51,7 +51,7 @@
 | [src/assembly](src/assembly/) | 图集编码、预览导出与完整性检查 |
 | [tests](tests/) | 已验收版本的像素校验值和分层记录 |
 
-从源码重建请参阅[环境配置、动作参数与回归检查](docs/build.md)。只想使用桌宠可以直接下载[发布文件](https://github.com/Hippo1013/Columbina/releases/latest)。
+从源码重建请参阅[环境配置、动作参数与回归检查](docs/build.md)。只想使用桌宠可以直接下载[发布文件](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest)。
 
 ## 项目说明
 
