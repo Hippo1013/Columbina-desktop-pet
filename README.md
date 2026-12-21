@@ -4,7 +4,7 @@
 
 《原神》哥伦比娅的非官方 ChatGPT 桌宠
 
-<img src="docs/media/look.gif" alt="哥伦比娅戴着眼罩，沿鼠标方向转头环视" width="220">
+<img src="docs/media/waving.gif" alt="哥伦比娅歪头挥手" width="220">
 
 **[下载离线工作台](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/Columbina.html)　·　[下载桌宠图集](https://github.com/Hippo1013/Columbina-desktop-pet/releases/latest/download/spritesheet.png)　·　[构建说明](docs/build.md)**
 
